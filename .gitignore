@@ -1,0 +1,43 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+*.slnx
+
+# GlucoCare: local cloud configuration (project URL + anon key). Never commit it.
+/Assets/GlucoCare/Resources/CloudConfig.asset
+/Assets/GlucoCare/Resources/CloudConfig.asset.meta
+# Never store service-role keys anywhere in this repository.
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+.utmp/
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.slnx
+*.user
+# Local tooling and signing
+.mcp.json
+*.keystore
+*.jks
+*.apk
+*.aab
+*.orig~
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+
+# Large QA captures
+/QC/

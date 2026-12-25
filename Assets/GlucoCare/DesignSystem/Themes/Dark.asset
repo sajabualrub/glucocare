@@ -1,0 +1,98 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f690efeec5446d24e82d9b8df9aae675, type: 3}
+  m_Name: Dark
+  m_EditorClassIdentifier: GlucoCare.UI::GlucoCare.UI.DesignSystem.ThemeTokens
+  mode: 1
+  colors:
+  - token: 0
+    color: {r: 0.06666667, g: 0.07450981, b: 0.07058824, a: 1}
+  - token: 1
+    color: {r: 0.09803922, g: 0.10980392, b: 0.101960786, a: 1}
+  - token: 2
+    color: {r: 0.13333334, g: 0.14901961, b: 0.14117648, a: 1}
+  - token: 3
+    color: {r: 0.047058824, g: 0.05490196, b: 0.050980393, a: 1}
+  - token: 4
+    color: {r: 0.18039216, g: 0.2, b: 0.1882353, a: 1}
+  - token: 5
+    color: {r: 0.5294118, g: 0.5568628, b: 0.5372549, a: 1}
+  - token: 6
+    color: {r: 0.16470589, g: 0.18039216, b: 0.16862746, a: 1}
+  - token: 7
+    color: {r: 0, g: 0, b: 0, a: 0.6509804}
+  - token: 8
+    color: {r: 0, g: 0, b: 0, a: 0.34901962}
+  - token: 9
+    color: {r: 0, g: 0, b: 0, a: 0.5019608}
+  - token: 20
+    color: {r: 0.9254902, g: 0.93333334, b: 0.92156863, a: 1}
+  - token: 21
+    color: {r: 0.7254902, g: 0.7490196, b: 0.73333335, a: 1}
+  - token: 22
+    color: {r: 0.58431375, g: 0.6117647, b: 0.5921569, a: 1}
+  - token: 23
+    color: {r: 0.43137255, g: 0.45490196, b: 0.4392157, a: 1}
+  - token: 24
+    color: {r: 0.05882353, g: 0.12156863, b: 0.09019608, a: 1}
+  - token: 40
+    color: {r: 0.5254902, g: 0.74509805, b: 0.61960787, a: 1}
+  - token: 41
+    color: {r: 0.6156863, g: 0.8039216, b: 0.69411767, a: 1}
+  - token: 42
+    color: {r: 0.12941177, g: 0.20784314, b: 0.16470589, a: 1}
+  - token: 43
+    color: {r: 0.5764706, g: 0.78039217, b: 0.6627451, a: 1}
+  - token: 44
+    color: {r: 0.17254902, g: 0.1882353, b: 0.1764706, a: 1}
+  - token: 60
+    color: {r: 0.9490196, g: 0.6431373, b: 0.60784316, a: 1}
+  - token: 61
+    color: {r: 0.22745098, g: 0.14117648, b: 0.12941177, a: 1}
+  - token: 62
+    color: {r: 0.5764706, g: 0.8039216, b: 0.6666667, a: 1}
+  - token: 63
+    color: {r: 0.11764706, g: 0.2, b: 0.15686275, a: 1}
+  - token: 64
+    color: {r: 0.9019608, g: 0.74509805, b: 0.44705883, a: 1}
+  - token: 65
+    color: {r: 0.21568628, g: 0.1764706, b: 0.09803922, a: 1}
+  - token: 66
+    color: {r: 1, g: 0.69803923, b: 0.7529412, a: 1}
+  - token: 67
+    color: {r: 0.2901961, g: 0.050980393, b: 0.10980392, a: 1}
+  - token: 80
+    color: {r: 0.14117648, g: 0.2784314, b: 0.22745098, a: 1}
+  - token: 81
+    color: {r: 0.9490196, g: 0.9647059, b: 0.9529412, a: 1}
+  - token: 82
+    color: {r: 0.7607843, g: 0.8392157, b: 0.7921569, a: 1}
+  - token: 83
+    color: {r: 0.56078434, g: 0.76862746, b: 0.64705884, a: 1}
+  - token: 100
+    color: {r: 0.5764706, g: 0.8039216, b: 0.6666667, a: 1}
+  - token: 101
+    color: {r: 0.10980392, g: 0.19215687, b: 0.15294118, a: 1}
+  - token: 102
+    color: {r: 0.8862745, g: 0.7764706, b: 0.47843137, a: 1}
+  - token: 103
+    color: {r: 0.20784314, g: 0.1764706, b: 0.08627451, a: 1}
+  - token: 104
+    color: {r: 0.9411765, g: 0.654902, b: 0.57254905, a: 1}
+  - token: 105
+    color: {r: 0.22745098, g: 0.14509805, b: 0.12156863, a: 1}
+  - token: 106
+    color: {r: 0.6117647, g: 0.7607843, b: 0.9019608, a: 1}
+  - token: 107
+    color: {r: 0.105882354, g: 0.16862746, b: 0.22745098, a: 1}
+  - token: 110
+    color: {r: 0.5254902, g: 0.74509805, b: 0.61960787, a: 0.18039216}

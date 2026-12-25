@@ -1,0 +1,1482 @@
+{
+ "version": 1,
+ "generated": "2026-11-01",
+ "source": "USDA, Agricultural Research Service. FoodData Central. fdc.nal.usda.gov (public domain, CC0). SR Legacy and FNDDS records.",
+ "items": [
+  {
+   "id": "pita_white",
+   "nameEn": "Arabic bread, white (pita)",
+   "nameAr": "خبز عربي أبيض",
+   "category": "grains",
+   "carbsPer100g": 55.7,
+   "fibrePer100g": 2.2,
+   "sugarPer100g": 1.3,
+   "proteinPer100g": 9.1,
+   "fatPer100g": 1.2,
+   "kcalPer100g": 275,
+   "portions": [
+    {
+     "labelEn": "1 small loaf",
+     "labelAr": "رغيف صغير",
+     "grams": 28.0
+    },
+    {
+     "labelEn": "1 large loaf",
+     "labelAr": "رغيف كبير",
+     "grams": 60.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "174915",
+   "sourceDescription": "Bread, pita, white, enriched",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "pita_wholewheat",
+   "nameEn": "Arabic bread, wholemeal (pita)",
+   "nameAr": "خبز عربي أسمر",
+   "category": "grains",
+   "carbsPer100g": 55.9,
+   "fibrePer100g": 6.1,
+   "sugarPer100g": 2.87,
+   "proteinPer100g": 9.8,
+   "fatPer100g": 1.71,
+   "kcalPer100g": 262,
+   "portions": [
+    {
+     "labelEn": "1 small loaf",
+     "labelAr": "رغيف صغير",
+     "grams": 28.0
+    },
+    {
+     "labelEn": "1 large loaf",
+     "labelAr": "رغيف كبير",
+     "grams": 64.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "174916",
+   "sourceDescription": "Bread, pita, whole-wheat",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "bread_white",
+   "nameEn": "White bread, sliced",
+   "nameAr": "خبز أبيض شرائح",
+   "category": "grains",
+   "carbsPer100g": 49.4,
+   "fibrePer100g": 2.7,
+   "sugarPer100g": 5.67,
+   "proteinPer100g": 8.85,
+   "fatPer100g": 3.33,
+   "kcalPer100g": 266,
+   "portions": [
+    {
+     "labelEn": "1 slice",
+     "labelAr": "شريحة واحدة",
+     "grams": 29.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "174924",
+   "sourceDescription": "Bread, white, commercially prepared (includes soft bread crumbs)",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "rice_white",
+   "nameEn": "White rice, cooked",
+   "nameAr": "أرز أبيض مطبوخ",
+   "category": "grains",
+   "carbsPer100g": 28.2,
+   "fibrePer100g": 0.4,
+   "sugarPer100g": 0.05,
+   "proteinPer100g": 2.69,
+   "fatPer100g": 0.28,
+   "kcalPer100g": 130,
+   "portions": [
+    {
+     "labelEn": "1 cup",
+     "labelAr": "كوب واحد",
+     "grams": 158.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "168878",
+   "sourceDescription": "Rice, white, long-grain, regular, enriched, cooked",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "rice_brown",
+   "nameEn": "Brown rice, cooked",
+   "nameAr": "أرز بني مطبوخ",
+   "category": "grains",
+   "carbsPer100g": 25.6,
+   "fibrePer100g": 1.6,
+   "sugarPer100g": 0.24,
+   "proteinPer100g": 2.74,
+   "fatPer100g": 0.97,
+   "kcalPer100g": 123,
+   "portions": [
+    {
+     "labelEn": "1 cup",
+     "labelAr": "كوب واحد",
+     "grams": 202.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "169704",
+   "sourceDescription": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "bulgur",
+   "nameEn": "Bulgur, cooked",
+   "nameAr": "برغل مطبوخ",
+   "category": "grains",
+   "carbsPer100g": 18.6,
+   "fibrePer100g": 4.5,
+   "sugarPer100g": 0.1,
+   "proteinPer100g": 3.08,
+   "fatPer100g": 0.24,
+   "kcalPer100g": 83,
+   "portions": [
+    {
+     "labelEn": "1 cup",
+     "labelAr": "كوب واحد",
+     "grams": 182.0
+    },
+    {
+     "labelEn": "1 tablespoon",
+     "labelAr": "ملعقة كبيرة",
+     "grams": 8.4
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "170287",
+   "sourceDescription": "Bulgur, cooked",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "pasta",
+   "nameEn": "Pasta, cooked",
+   "nameAr": "معكرونة مطبوخة",
+   "category": "grains",
+   "carbsPer100g": 30.9,
+   "fibrePer100g": 1.8,
+   "sugarPer100g": 0.56,
+   "proteinPer100g": 5.8,
+   "fatPer100g": 0.93,
+   "kcalPer100g": 158,
+   "portions": [
+    {
+     "labelEn": "1 cup",
+     "labelAr": "كوب واحد",
+     "grams": 107.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "169737",
+   "sourceDescription": "Pasta, cooked, enriched, without added salt",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "oats",
+   "nameEn": "Oatmeal (oats cooked in water)",
+   "nameAr": "شوفان مطبوخ بالماء",
+   "category": "grains",
+   "carbsPer100g": 12.0,
+   "fibrePer100g": 1.7,
+   "sugarPer100g": 0.27,
+   "proteinPer100g": 2.54,
+   "fatPer100g": 1.52,
+   "kcalPer100g": 71,
+   "portions": [
+    {
+     "labelEn": "1 cup",
+     "labelAr": "كوب واحد",
+     "grams": 234.0
+    },
+    {
+     "labelEn": "¾ cup",
+     "labelAr": "ثلاثة أرباع كوب",
+     "grams": 175.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "173905",
+   "sourceDescription": "Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "potato",
+   "nameEn": "Potato, boiled",
+   "nameAr": "بطاطا مسلوقة",
+   "category": "grains",
+   "carbsPer100g": 20.0,
+   "fibrePer100g": 1.8,
+   "sugarPer100g": 0.89,
+   "proteinPer100g": 1.71,
+   "fatPer100g": 0.1,
+   "kcalPer100g": 86,
+   "portions": [
+    {
+     "labelEn": "1 small",
+     "labelAr": "حبة صغيرة",
+     "grams": 125.0
+    },
+    {
+     "labelEn": "1 medium",
+     "labelAr": "حبة متوسطة",
+     "grams": 167.0
+    },
+    {
+     "labelEn": "½ cup",
+     "labelAr": "نصف كوب",
+     "grams": 78.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "170440",
+   "sourceDescription": "Potatoes, boiled, cooked without skin, flesh, without salt",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "cornflakes",
+   "nameEn": "Corn flakes",
+   "nameAr": "رقائق الذرة",
+   "category": "grains",
+   "carbsPer100g": 88.0,
+   "fibrePer100g": 2.7,
+   "sugarPer100g": 7.84,
+   "proteinPer100g": 5.9,
+   "fatPer100g": 0.91,
+   "kcalPer100g": 384,
+   "portions": [
+    {
+     "labelEn": "1 cup",
+     "labelAr": "كوب واحد",
+     "grams": 28.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "174648",
+   "sourceDescription": "Cereals ready-to-eat, RALSTON Corn Flakes",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "hummus",
+   "nameEn": "Hummus",
+   "nameAr": "حمص بالطحينة",
+   "category": "dishes",
+   "carbsPer100g": 15.0,
+   "fibrePer100g": 5.5,
+   "sugarPer100g": 0.62,
+   "proteinPer100g": 7.78,
+   "fatPer100g": 17.8,
+   "kcalPer100g": 237,
+   "portions": [
+    {
+     "labelEn": "1 tablespoon",
+     "labelAr": "ملعقة كبيرة",
+     "grams": 15.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "174289",
+   "sourceDescription": "Hummus, commercial",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "falafel",
+   "nameEn": "Falafel",
+   "nameAr": "فلافل",
+   "category": "dishes",
+   "carbsPer100g": 31.8,
+   "fibrePer100g": -1,
+   "sugarPer100g": -1,
+   "proteinPer100g": 13.3,
+   "fatPer100g": 17.8,
+   "kcalPer100g": 333,
+   "portions": [
+    {
+     "labelEn": "1 piece",
+     "labelAr": "قرص واحد",
+     "grams": 17.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "172455",
+   "sourceDescription": "Falafel, home-prepared",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "ful",
+   "nameEn": "Ful medames (fava beans, boiled, plain)",
+   "nameAr": "فول مدمس (مسلوق بدون إضافات)",
+   "category": "dishes",
+   "carbsPer100g": 19.6,
+   "fibrePer100g": 5.4,
+   "sugarPer100g": 1.82,
+   "proteinPer100g": 7.6,
+   "fatPer100g": 0.4,
+   "kcalPer100g": 110,
+   "portions": [
+    {
+     "labelEn": "1 cup",
+     "labelAr": "كوب واحد",
+     "grams": 170.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "173753",
+   "sourceDescription": "Broadbeans (fava beans), mature seeds, cooked, boiled, without salt",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "lentil_soup",
+   "nameEn": "Lentil soup",
+   "nameAr": "شوربة عدس",
+   "category": "dishes",
+   "carbsPer100g": 10.2,
+   "fibrePer100g": 3.7,
+   "sugarPer100g": 1.72,
+   "proteinPer100g": 3.82,
+   "fatPer100g": 0.69,
+   "kcalPer100g": 60,
+   "portions": [
+    {
+     "labelEn": "1 cup",
+     "labelAr": "كوب واحد",
+     "grams": 255
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "2707462",
+   "sourceDescription": "Soup, lentil",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "tabbouleh",
+   "nameEn": "Tabbouleh",
+   "nameAr": "تبولة",
+   "category": "dishes",
+   "carbsPer100g": 9.65,
+   "fibrePer100g": 1.8,
+   "sugarPer100g": 1.34,
+   "proteinPer100g": 1.64,
+   "fatPer100g": 9.66,
+   "kcalPer100g": 127,
+   "portions": [
+    {
+     "labelEn": "1 cup",
+     "labelAr": "كوب واحد",
+     "grams": 160
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "2709131",
+   "sourceDescription": "Tabbouleh",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "chickpeas",
+   "nameEn": "Chickpeas, boiled",
+   "nameAr": "حمص حب مسلوق",
+   "category": "protein",
+   "carbsPer100g": 27.4,
+   "fibrePer100g": 7.6,
+   "sugarPer100g": 4.8,
+   "proteinPer100g": 8.86,
+   "fatPer100g": 2.59,
+   "kcalPer100g": 164,
+   "portions": [
+    {
+     "labelEn": "1 cup",
+     "labelAr": "كوب واحد",
+     "grams": 164.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "173757",
+   "sourceDescription": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "lentils",
+   "nameEn": "Lentils, boiled",
+   "nameAr": "عدس مسلوق",
+   "category": "protein",
+   "carbsPer100g": 20.1,
+   "fibrePer100g": 7.9,
+   "sugarPer100g": 1.8,
+   "proteinPer100g": 9.02,
+   "fatPer100g": 0.38,
+   "kcalPer100g": 116,
+   "portions": [
+    {
+     "labelEn": "1 cup",
+     "labelAr": "كوب واحد",
+     "grams": 198.0
+    },
+    {
+     "labelEn": "1 tablespoon",
+     "labelAr": "ملعقة كبيرة",
+     "grams": 12.3
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "172421",
+   "sourceDescription": "Lentils, mature seeds, cooked, boiled, without salt",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "milk_whole",
+   "nameEn": "Milk, whole",
+   "nameAr": "حليب كامل الدسم",
+   "category": "dairy",
+   "carbsPer100g": 4.8,
+   "fibrePer100g": 0.0,
+   "sugarPer100g": 5.05,
+   "proteinPer100g": 3.15,
+   "fatPer100g": 3.25,
+   "kcalPer100g": 61,
+   "portions": [
+    {
+     "labelEn": "1 cup",
+     "labelAr": "كوب واحد",
+     "grams": 244.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "171265",
+   "sourceDescription": "Milk, whole, 3.25% milkfat, with added vitamin D",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "milk_lowfat",
+   "nameEn": "Milk, low fat (1%)",
+   "nameAr": "حليب قليل الدسم (1%)",
+   "category": "dairy",
+   "carbsPer100g": 4.99,
+   "fibrePer100g": 0.0,
+   "sugarPer100g": 5.2,
+   "proteinPer100g": 3.37,
+   "fatPer100g": 0.97,
+   "kcalPer100g": 42,
+   "portions": [
+    {
+     "labelEn": "1 cup",
+     "labelAr": "كوب واحد",
+     "grams": 244.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "170872",
+   "sourceDescription": "Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "yogurt",
+   "nameEn": "Yogurt, plain",
+   "nameAr": "لبن زبادي سادة",
+   "category": "dairy",
+   "carbsPer100g": 4.66,
+   "fibrePer100g": 0.0,
+   "sugarPer100g": 4.66,
+   "proteinPer100g": 3.47,
+   "fatPer100g": 3.25,
+   "kcalPer100g": 61,
+   "portions": [
+    {
+     "labelEn": "1 cup",
+     "labelAr": "كوب واحد",
+     "grams": 245.0
+    },
+    {
+     "labelEn": "1 small pot (170 g)",
+     "labelAr": "علبة صغيرة (170 غ)",
+     "grams": 170.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "171284",
+   "sourceDescription": "Yogurt, plain, whole milk",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "greek_yogurt",
+   "nameEn": "Greek yogurt, plain",
+   "nameAr": "زبادي يوناني سادة",
+   "category": "dairy",
+   "carbsPer100g": 3.98,
+   "fibrePer100g": 0.0,
+   "sugarPer100g": 4.0,
+   "proteinPer100g": 9.0,
+   "fatPer100g": 5.0,
+   "kcalPer100g": 97,
+   "portions": [
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "171304",
+   "sourceDescription": "Yogurt, Greek, plain, whole milk",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "feta",
+   "nameEn": "Feta cheese",
+   "nameAr": "جبنة فيتا",
+   "category": "dairy",
+   "carbsPer100g": 3.88,
+   "fibrePer100g": 0.0,
+   "sugarPer100g": 0.0,
+   "proteinPer100g": 14.2,
+   "fatPer100g": 21.5,
+   "kcalPer100g": 265,
+   "portions": [
+    {
+     "labelEn": "1 slice (about 28 g)",
+     "labelAr": "شريحة (نحو 28 غ)",
+     "grams": 28.35
+    },
+    {
+     "labelEn": "1 cup, crumbled",
+     "labelAr": "كوب مفتت",
+     "grams": 150.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "173420",
+   "sourceDescription": "Cheese, feta",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "egg",
+   "nameEn": "Egg, boiled",
+   "nameAr": "بيض مسلوق",
+   "category": "protein",
+   "carbsPer100g": 1.12,
+   "fibrePer100g": 0.0,
+   "sugarPer100g": 1.12,
+   "proteinPer100g": 12.6,
+   "fatPer100g": 10.6,
+   "kcalPer100g": 155,
+   "portions": [
+    {
+     "labelEn": "1 large egg",
+     "labelAr": "بيضة كبيرة",
+     "grams": 50.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "173424",
+   "sourceDescription": "Egg, whole, cooked, hard-boiled",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "chicken",
+   "nameEn": "Chicken breast, roasted",
+   "nameAr": "صدر دجاج مشوي",
+   "category": "protein",
+   "carbsPer100g": 0.0,
+   "fibrePer100g": 0.0,
+   "sugarPer100g": 0.0,
+   "proteinPer100g": 31.0,
+   "fatPer100g": 3.57,
+   "kcalPer100g": 165,
+   "portions": [
+    {
+     "labelEn": "½ breast",
+     "labelAr": "نصف صدر",
+     "grams": 86.0
+    },
+    {
+     "labelEn": "1 cup, chopped",
+     "labelAr": "كوب مقطع",
+     "grams": 140.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "171477",
+   "sourceDescription": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "fish",
+   "nameEn": "Fish (tilapia), baked",
+   "nameAr": "سمك بلطي مشوي",
+   "category": "protein",
+   "carbsPer100g": 0.0,
+   "fibrePer100g": 0.0,
+   "sugarPer100g": 0.0,
+   "proteinPer100g": 26.2,
+   "fatPer100g": 2.65,
+   "kcalPer100g": 128,
+   "portions": [
+    {
+     "labelEn": "1 fillet",
+     "labelAr": "شريحة سمك",
+     "grams": 87.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "175177",
+   "sourceDescription": "Fish, tilapia, cooked, dry heat",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "tuna",
+   "nameEn": "Tuna in water, drained",
+   "nameAr": "تونة بالماء مصفاة",
+   "category": "protein",
+   "carbsPer100g": 0.0,
+   "fibrePer100g": 0.0,
+   "sugarPer100g": 0.0,
+   "proteinPer100g": 19.4,
+   "fatPer100g": 0.96,
+   "kcalPer100g": 86,
+   "portions": [
+    {
+     "labelEn": "1 can",
+     "labelAr": "علبة واحدة",
+     "grams": 165.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "173709",
+   "sourceDescription": "Fish, tuna, light, canned in water, drained solids (Includes foods for USDA's Food Distribution Program)",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "apple",
+   "nameEn": "Apple",
+   "nameAr": "تفاح",
+   "category": "fruit",
+   "carbsPer100g": 13.8,
+   "fibrePer100g": 2.4,
+   "sugarPer100g": 10.4,
+   "proteinPer100g": 0.26,
+   "fatPer100g": 0.17,
+   "kcalPer100g": 52,
+   "portions": [
+    {
+     "labelEn": "1 small",
+     "labelAr": "حبة صغيرة",
+     "grams": 149.0
+    },
+    {
+     "labelEn": "1 medium",
+     "labelAr": "حبة متوسطة",
+     "grams": 182.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "171688",
+   "sourceDescription": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "banana",
+   "nameEn": "Banana",
+   "nameAr": "موز",
+   "category": "fruit",
+   "carbsPer100g": 22.8,
+   "fibrePer100g": 2.6,
+   "sugarPer100g": 12.2,
+   "proteinPer100g": 1.09,
+   "fatPer100g": 0.33,
+   "kcalPer100g": 89,
+   "portions": [
+    {
+     "labelEn": "1 small",
+     "labelAr": "حبة صغيرة",
+     "grams": 101.0
+    },
+    {
+     "labelEn": "1 medium",
+     "labelAr": "حبة متوسطة",
+     "grams": 118.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "173944",
+   "sourceDescription": "Bananas, raw",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "orange",
+   "nameEn": "Orange",
+   "nameAr": "برتقال",
+   "category": "fruit",
+   "carbsPer100g": 11.8,
+   "fibrePer100g": 2.4,
+   "sugarPer100g": 9.35,
+   "proteinPer100g": 0.94,
+   "fatPer100g": 0.12,
+   "kcalPer100g": 47,
+   "portions": [
+    {
+     "labelEn": "1 small",
+     "labelAr": "حبة صغيرة",
+     "grams": 96.0
+    },
+    {
+     "labelEn": "1 medium",
+     "labelAr": "حبة متوسطة",
+     "grams": 131.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "169097",
+   "sourceDescription": "Oranges, raw, all commercial varieties",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "dates_medjool",
+   "nameEn": "Dates, Medjool",
+   "nameAr": "تمر مجهول",
+   "category": "fruit",
+   "carbsPer100g": 75.0,
+   "fibrePer100g": 6.7,
+   "sugarPer100g": 66.5,
+   "proteinPer100g": 1.81,
+   "fatPer100g": 0.15,
+   "kcalPer100g": 277,
+   "portions": [
+    {
+     "labelEn": "1 date",
+     "labelAr": "تمرة واحدة",
+     "grams": 24.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "168191",
+   "sourceDescription": "Dates, medjool",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "dates_deglet",
+   "nameEn": "Dates, Deglet Noor",
+   "nameAr": "تمر دقلة نور",
+   "category": "fruit",
+   "carbsPer100g": 75.0,
+   "fibrePer100g": 8.0,
+   "sugarPer100g": 63.4,
+   "proteinPer100g": 2.45,
+   "fatPer100g": 0.39,
+   "kcalPer100g": 282,
+   "portions": [
+    {
+     "labelEn": "1 date",
+     "labelAr": "تمرة واحدة",
+     "grams": 7.1
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "171726",
+   "sourceDescription": "Dates, deglet noor",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "grapes",
+   "nameEn": "Grapes",
+   "nameAr": "عنب",
+   "category": "fruit",
+   "carbsPer100g": 18.1,
+   "fibrePer100g": 0.9,
+   "sugarPer100g": 15.5,
+   "proteinPer100g": 0.72,
+   "fatPer100g": 0.16,
+   "kcalPer100g": 69,
+   "portions": [
+    {
+     "labelEn": "10 grapes",
+     "labelAr": "10 حبات",
+     "grams": 49.0
+    },
+    {
+     "labelEn": "1 cup",
+     "labelAr": "كوب واحد",
+     "grams": 151.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "174683",
+   "sourceDescription": "Grapes, red or green (European type, such as Thompson seedless), raw",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "watermelon",
+   "nameEn": "Watermelon",
+   "nameAr": "بطيخ",
+   "category": "fruit",
+   "carbsPer100g": 7.55,
+   "fibrePer100g": 0.4,
+   "sugarPer100g": 6.2,
+   "proteinPer100g": 0.61,
+   "fatPer100g": 0.15,
+   "kcalPer100g": 30,
+   "portions": [
+    {
+     "labelEn": "1 cup, diced",
+     "labelAr": "كوب مكعبات",
+     "grams": 152.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "167765",
+   "sourceDescription": "Watermelon, raw",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "tomato",
+   "nameEn": "Tomato",
+   "nameAr": "طماطم",
+   "category": "vegetables",
+   "carbsPer100g": 3.89,
+   "fibrePer100g": 1.2,
+   "sugarPer100g": 2.63,
+   "proteinPer100g": 0.88,
+   "fatPer100g": 0.2,
+   "kcalPer100g": 18,
+   "portions": [
+    {
+     "labelEn": "1 medium",
+     "labelAr": "حبة متوسطة",
+     "grams": 123.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "170457",
+   "sourceDescription": "Tomatoes, red, ripe, raw, year round average",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "cucumber",
+   "nameEn": "Cucumber",
+   "nameAr": "خيار",
+   "category": "vegetables",
+   "carbsPer100g": 3.63,
+   "fibrePer100g": 0.5,
+   "sugarPer100g": 1.67,
+   "proteinPer100g": 0.65,
+   "fatPer100g": 0.11,
+   "kcalPer100g": 15,
+   "portions": [
+    {
+     "labelEn": "½ cup, sliced",
+     "labelAr": "نصف كوب شرائح",
+     "grams": 52.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "168409",
+   "sourceDescription": "Cucumber, with peel, raw",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "carrot",
+   "nameEn": "Carrot",
+   "nameAr": "جزر",
+   "category": "vegetables",
+   "carbsPer100g": 9.58,
+   "fibrePer100g": 2.8,
+   "sugarPer100g": 4.74,
+   "proteinPer100g": 0.93,
+   "fatPer100g": 0.24,
+   "kcalPer100g": 41,
+   "portions": [
+    {
+     "labelEn": "1 medium",
+     "labelAr": "حبة متوسطة",
+     "grams": 61.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "170393",
+   "sourceDescription": "Carrots, raw",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "lettuce",
+   "nameEn": "Lettuce (romaine)",
+   "nameAr": "خس",
+   "category": "vegetables",
+   "carbsPer100g": 3.29,
+   "fibrePer100g": 2.1,
+   "sugarPer100g": 1.19,
+   "proteinPer100g": 1.23,
+   "fatPer100g": 0.3,
+   "kcalPer100g": 17,
+   "portions": [
+    {
+     "labelEn": "1 cup, shredded",
+     "labelAr": "كوب مقطع",
+     "grams": 47.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "169247",
+   "sourceDescription": "Lettuce, cos or romaine, raw",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "olives",
+   "nameEn": "Olives",
+   "nameAr": "زيتون",
+   "category": "vegetables",
+   "carbsPer100g": 6.04,
+   "fibrePer100g": 1.6,
+   "sugarPer100g": 0.0,
+   "proteinPer100g": 0.84,
+   "fatPer100g": 10.9,
+   "kcalPer100g": 116,
+   "portions": [
+    {
+     "labelEn": "1 olive",
+     "labelAr": "حبة زيتون",
+     "grams": 4.4
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "169094",
+   "sourceDescription": "Olives, ripe, canned (small-extra large)",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "orange_juice",
+   "nameEn": "Orange juice, fresh",
+   "nameAr": "عصير برتقال طازج",
+   "category": "drinks",
+   "carbsPer100g": 10.4,
+   "fibrePer100g": 0.2,
+   "sugarPer100g": 8.4,
+   "proteinPer100g": 0.7,
+   "fatPer100g": 0.2,
+   "kcalPer100g": 45,
+   "portions": [
+    {
+     "labelEn": "1 cup",
+     "labelAr": "كوب واحد",
+     "grams": 248.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "169098",
+   "sourceDescription": "Orange juice, raw (Includes foods for USDA's Food Distribution Program)",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "tea_black",
+   "nameEn": "Black tea, no sugar",
+   "nameAr": "شاي بدون سكر",
+   "category": "drinks",
+   "carbsPer100g": 0.3,
+   "fibrePer100g": 0,
+   "sugarPer100g": 0,
+   "proteinPer100g": 0,
+   "fatPer100g": 0,
+   "kcalPer100g": 1,
+   "portions": [
+    {
+     "labelEn": "1 cup",
+     "labelAr": "كوب واحد",
+     "grams": 240
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "2710488",
+   "sourceDescription": "Tea, hot, leaf, black",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "cola",
+   "nameEn": "Cola (regular)",
+   "nameAr": "مشروب كولا (عادي)",
+   "category": "drinks",
+   "carbsPer100g": 10.4,
+   "fibrePer100g": 0.0,
+   "sugarPer100g": 9.94,
+   "proteinPer100g": 0.0,
+   "fatPer100g": 0.25,
+   "kcalPer100g": 42,
+   "portions": [
+    {
+     "labelEn": "1 can (355 ml)",
+     "labelAr": "علبة (355 مل)",
+     "grams": 370.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "174852",
+   "sourceDescription": "Beverages, carbonated, cola, regular",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "baklava",
+   "nameEn": "Baklava",
+   "nameAr": "بقلاوة",
+   "category": "sweets",
+   "carbsPer100g": 37.55,
+   "fibrePer100g": 2.5,
+   "sugarPer100g": 12.8,
+   "proteinPer100g": 6.58,
+   "fatPer100g": 29.34,
+   "kcalPer100g": 440,
+   "portions": [
+    {
+     "labelEn": "1 piece",
+     "labelAr": "قطعة واحدة",
+     "grams": 80
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "2708044",
+   "sourceDescription": "Baklava",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "honey",
+   "nameEn": "Honey",
+   "nameAr": "عسل",
+   "category": "sweets",
+   "carbsPer100g": 82.4,
+   "fibrePer100g": 0.2,
+   "sugarPer100g": 82.1,
+   "proteinPer100g": 0.3,
+   "fatPer100g": 0.0,
+   "kcalPer100g": 304,
+   "portions": [
+    {
+     "labelEn": "1 tablespoon",
+     "labelAr": "ملعقة كبيرة",
+     "grams": 21.0
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "169640",
+   "sourceDescription": "Honey",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "sugar",
+   "nameEn": "Sugar",
+   "nameAr": "سكر",
+   "category": "sweets",
+   "carbsPer100g": 100,
+   "fibrePer100g": 0.0,
+   "sugarPer100g": 99.8,
+   "proteinPer100g": 0.0,
+   "fatPer100g": 0.0,
+   "kcalPer100g": 387,
+   "portions": [
+    {
+     "labelEn": "1 teaspoon",
+     "labelAr": "ملعقة صغيرة",
+     "grams": 4.2
+    },
+    {
+     "labelEn": "1 cube",
+     "labelAr": "مكعب واحد",
+     "grams": 2.3
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "169655",
+   "sourceDescription": "Sugars, granulated",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "almonds",
+   "nameEn": "Almonds",
+   "nameAr": "لوز",
+   "category": "protein",
+   "carbsPer100g": 21.6,
+   "fibrePer100g": 12.5,
+   "sugarPer100g": 4.35,
+   "proteinPer100g": 21.2,
+   "fatPer100g": 49.9,
+   "kcalPer100g": 579,
+   "portions": [
+    {
+     "labelEn": "1 handful (23 almonds)",
+     "labelAr": "حفنة (23 حبة)",
+     "grams": 28.35
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central",
+   "sourceId": "170567",
+   "sourceDescription": "Nuts, almonds",
+   "reviewed": true,
+   "note": "",
+   "photo": ""
+  },
+  {
+   "id": "tea_sugar",
+   "nameEn": "Tea with sugar (2 tsp per cup)",
+   "nameAr": "شاي بالسكر (ملعقتان صغيرتان للكوب)",
+   "category": "drinks",
+   "carbsPer100g": 3.67,
+   "fibrePer100g": 0.0,
+   "sugarPer100g": 3.37,
+   "proteinPer100g": 0.0,
+   "fatPer100g": 0.0,
+   "kcalPer100g": 14.05,
+   "portions": [
+    {
+     "labelEn": "1 cup",
+     "labelAr": "كوب واحد",
+     "grams": 248.4
+    },
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central, calculated",
+   "sourceId": "2710488+169655",
+   "sourceDescription": "Calculated: 1 cup Tea, hot, leaf, black (240 g) + 2 tsp Sugars, granulated (8.4 g)",
+   "reviewed": false,
+   "note": "Recipe estimate; sugar per cup varies.",
+   "photo": ""
+  },
+  {
+   "id": "labneh",
+   "nameEn": "Labneh",
+   "nameAr": "لبنة",
+   "category": "dairy",
+   "carbsPer100g": 3.98,
+   "fibrePer100g": 0.0,
+   "sugarPer100g": 4.0,
+   "proteinPer100g": 9.0,
+   "fatPer100g": 5.0,
+   "kcalPer100g": 97,
+   "portions": [
+    {
+     "labelEn": "100 g",
+     "labelAr": "100 غ",
+     "grams": 100
+    }
+   ],
+   "source": "USDA FoodData Central, stand-in",
+   "sourceId": "171304",
+   "sourceDescription": "Yogurt, Greek, plain, whole milk (used as a stand-in for labneh)",
+   "reviewed": false,
+   "note": "No labneh entry in FDC; values from whole-milk Greek yogurt.",
+   "photo": ""
+  }
+ ]
+}

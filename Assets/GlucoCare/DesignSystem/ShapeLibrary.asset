@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a2799d1ef354794696d29fe7c62ff9f, type: 3}
+  m_Name: ShapeLibrary
+  m_EditorClassIdentifier: GlucoCare.UI::GlucoCare.UI.DesignSystem.ShapeLibrary
+  fillSm: {fileID: 21300000, guid: cf80772d1ef0e574c945bfc81a9438f2, type: 3}
+  fillMd: {fileID: 21300000, guid: 192c15276b6338f458671302dc71c8fc, type: 3}
+  fillLg: {fileID: 21300000, guid: fe9c8c3e6ddcd784c869de789d48e766, type: 3}
+  fillXl: {fileID: 21300000, guid: 654514613e5ba834a99448314d5f01ea, type: 3}
+  fillPill: {fileID: 21300000, guid: 7d0e22e9ef9489e4e8dabed50904cbe9, type: 3}
+  circle: {fileID: 21300000, guid: ce1c0e138d5046644b0d6b6de847eb5b, type: 3}
+  strokeMd: {fileID: 21300000, guid: ebb73f3ec05e8584089a66dd92ee740d, type: 3}
+  strokeMdFocus: {fileID: 21300000, guid: a73c2d17ed60f6347b7c83793cac92c2, type: 3}
+  strokeLg: {fileID: 21300000, guid: 9ab3d413b5f527845b470a64d762adf3, type: 3}
+  strokeXl: {fileID: 21300000, guid: b1a3b2c43a54de14fb57ac6832e95f8f, type: 3}
+  strokePill: {fileID: 21300000, guid: e121f5e0444931d4c9a2d57c4d9420df, type: 3}
+  shadow: {fileID: 21300000, guid: ee876b13c5a346e4e9c92800e726fc1b, type: 3}
+  icons:
+  - id: 0
+    sprite: {fileID: 21300000, guid: 6ac5ee846aea68d4bbd9832f9abdbe23, type: 3}
+  - id: 1
+    sprite: {fileID: 21300000, guid: 0ae260d3142c1fd4c80d9ceda816cd3a, type: 3}
+  - id: 2
+    sprite: {fileID: 21300000, guid: 1420e951eee202b4499bfd6df215ed9e, type: 3}
+  - id: 3
+    sprite: {fileID: 21300000, guid: fe5bf1625d073fb4dbcec643247c0a11, type: 3}
+  - id: 4
+    sprite: {fileID: 21300000, guid: 1e3c81474a04ca441bf2f928d64c6751, type: 3}
+  - id: 5
+    sprite: {fileID: 21300000, guid: 41362f6bac4faac489b6800b9be11647, type: 3}
+  - id: 6
+    sprite: {fileID: 21300000, guid: b12b88737c43d6343b05bcb994a56e45, type: 3}
+  - id: 7
+    sprite: {fileID: 21300000, guid: f10db23a59e22b448b2cad1504f7e79f, type: 3}
+  - id: 8
+    sprite: {fileID: 21300000, guid: 476d3ad4d6741094991f70fdcecb4061, type: 3}
+  - id: 9
+    sprite: {fileID: 21300000, guid: e8b9c55ec3257c24985fb4bb4403a94c, type: 3}
+  - id: 10
+    sprite: {fileID: 21300000, guid: 473be9fe1d64e724f908c9c052026571, type: 3}
+  - id: 11
+    sprite: {fileID: 21300000, guid: 7613da6a566d6a040bd596f9bd9072ea, type: 3}
+  - id: 12
+    sprite: {fileID: 21300000, guid: e2b53c765bfb7c04ab95c20715d68f5f, type: 3}
+  - id: 13
+    sprite: {fileID: 21300000, guid: 0675ffeaf7e5f3a4691911dd3bd49e15, type: 3}
+  - id: 14
+    sprite: {fileID: 21300000, guid: c0590777e2ebd8f41b9495220e7aa11d, type: 3}
+  - id: 16
+    sprite: {fileID: 21300000, guid: 46a062f38c9ca4049b93680374426340, type: 3}
+  - id: 17
+    sprite: {fileID: 21300000, guid: 157ac88729370294c822e6e2707c38f4, type: 3}
+  - id: 15
+    sprite: {fileID: 21300000, guid: afd96db439a4f12449358ffac6661c61, type: 3}
+  - id: 18
+    sprite: {fileID: 21300000, guid: 005607797cec211408e90f4be2cbd06b, type: 3}
+  - id: 19
+    sprite: {fileID: 21300000, guid: 5088465526eb73b45ac6c1239f34a0dc, type: 3}
+  - id: 20
+    sprite: {fileID: 21300000, guid: 9e1680c3102bcd547a057e958e8bb2b3, type: 3}
+  - id: 21
+    sprite: {fileID: 21300000, guid: b742d0c9fafbb0e4fa45b2ddb71c705d, type: 3}
+  - id: 22
+    sprite: {fileID: 21300000, guid: b396ed2bea7549548ac96f716723a9fd, type: 3}
+  - id: 23
+    sprite: {fileID: 21300000, guid: 8f5afe799385be549939905447e42cd6, type: 3}
+  - id: 24
+    sprite: {fileID: 21300000, guid: ada0b250c2cc9644386a9da1c104adf8, type: 3}
+  - id: 25
+    sprite: {fileID: 21300000, guid: 49a0baf37c19a494bafeb02ffa0c49a4, type: 3}
+  - id: 26
+    sprite: {fileID: 21300000, guid: 5eef44403d28c7c46896484f6d9b2ba0, type: 3}
+  - id: 27
+    sprite: {fileID: 21300000, guid: de31b9cbba30767419bafd6391fa9469, type: 3}

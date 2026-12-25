@@ -1,0 +1,18 @@
+{
+    "name": "GlucoCare.UI",
+    "rootNamespace": "GlucoCare.UI",
+    "references": [
+        "GlucoCare.Core",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

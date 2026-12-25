@@ -1,0 +1,16 @@
+{
+    "name": "GlucoCare.HealthData",
+    "rootNamespace": "GlucoCare.HealthData",
+    "references": [
+        "GlucoCare.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

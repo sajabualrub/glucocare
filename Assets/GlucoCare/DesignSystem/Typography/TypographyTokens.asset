@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f718d8bf885ac3d4b96b6686515af518, type: 3}
+  m_Name: TypographyTokens
+  m_EditorClassIdentifier: GlucoCare.UI::GlucoCare.UI.DesignSystem.TypographyTokens
+  styles:
+  - style: 0
+    latinFont: {fileID: 11400000, guid: bace2133df016aa48854dc2cace37241, type: 2}
+    arabicFont: {fileID: 11400000, guid: 0b5ea742529a3fa49a25a938ba7570b1, type: 2}
+    sizeSp: 44
+    lineHeightSp: 48
+    characterSpacing: -1.5
+    arabicSizeSp: 44
+    arabicLineSpacing: 0
+    usage: Primary glucose reading
+  - style: 1
+    latinFont: {fileID: 11400000, guid: bace2133df016aa48854dc2cace37241, type: 2}
+    arabicFont: {fileID: 11400000, guid: 0b5ea742529a3fa49a25a938ba7570b1, type: 2}
+    sizeSp: 30
+    lineHeightSp: 36
+    characterSpacing: -0.5
+    arabicSizeSp: 31
+    arabicLineSpacing: 4
+    usage: Screen titles
+  - style: 2
+    latinFont: {fileID: 11400000, guid: bace2133df016aa48854dc2cace37241, type: 2}
+    arabicFont: {fileID: 11400000, guid: 0b5ea742529a3fa49a25a938ba7570b1, type: 2}
+    sizeSp: 24
+    lineHeightSp: 30
+    characterSpacing: -0.25
+    arabicSizeSp: 25
+    arabicLineSpacing: 4
+    usage: Section titles, app bar
+  - style: 3
+    latinFont: {fileID: 11400000, guid: 10be5b839db3fba4baa6c9015ed96e6a, type: 2}
+    arabicFont: {fileID: 11400000, guid: 28ad30af0a03ea34ea598fc033fad1d4, type: 2}
+    sizeSp: 20
+    lineHeightSp: 26
+    characterSpacing: 0
+    arabicSizeSp: 21
+    arabicLineSpacing: 6
+    usage: Card and dialog titles
+  - style: 4
+    latinFont: {fileID: 11400000, guid: 336d9e72dee95e541a0cb6aeaaac83d0, type: 2}
+    arabicFont: {fileID: 11400000, guid: 876a88c12dac3d34785d86f6d530edb2, type: 2}
+    sizeSp: 18
+    lineHeightSp: 26
+    characterSpacing: 0
+    arabicSizeSp: 19
+    arabicLineSpacing: 8
+    usage: Lead paragraphs
+  - style: 5
+    latinFont: {fileID: 11400000, guid: 336d9e72dee95e541a0cb6aeaaac83d0, type: 2}
+    arabicFont: {fileID: 11400000, guid: 876a88c12dac3d34785d86f6d530edb2, type: 2}
+    sizeSp: 17
+    lineHeightSp: 24
+    characterSpacing: 0
+    arabicSizeSp: 18
+    arabicLineSpacing: 8
+    usage: Default body text
+  - style: 6
+    latinFont: {fileID: 11400000, guid: 10be5b839db3fba4baa6c9015ed96e6a, type: 2}
+    arabicFont: {fileID: 11400000, guid: 28ad30af0a03ea34ea598fc033fad1d4, type: 2}
+    sizeSp: 16
+    lineHeightSp: 20
+    characterSpacing: 0
+    arabicSizeSp: 17
+    arabicLineSpacing: 4
+    usage: Buttons, chips, field labels
+  - style: 7
+    latinFont: {fileID: 11400000, guid: bace2133df016aa48854dc2cace37241, type: 2}
+    arabicFont: {fileID: 11400000, guid: 0b5ea742529a3fa49a25a938ba7570b1, type: 2}
+    sizeSp: 16
+    lineHeightSp: 20
+    characterSpacing: 0
+    arabicSizeSp: 17
+    arabicLineSpacing: 4
+    usage: Selected navigation, emphasis
+  - style: 8
+    latinFont: {fileID: 11400000, guid: 336d9e72dee95e541a0cb6aeaaac83d0, type: 2}
+    arabicFont: {fileID: 11400000, guid: 876a88c12dac3d34785d86f6d530edb2, type: 2}
+    sizeSp: 14
+    lineHeightSp: 20
+    characterSpacing: 0
+    arabicSizeSp: 15
+    arabicLineSpacing: 8
+    usage: Metadata, helper text (smallest size)
+  - style: 9
+    latinFont: {fileID: 11400000, guid: 10be5b839db3fba4baa6c9015ed96e6a, type: 2}
+    arabicFont: {fileID: 11400000, guid: 28ad30af0a03ea34ea598fc033fad1d4, type: 2}
+    sizeSp: 14
+    lineHeightSp: 18
+    characterSpacing: 0
+    arabicSizeSp: 15
+    arabicLineSpacing: 4
+    usage: Bottom navigation labels, compact metadata
+  - style: 10
+    latinFont: {fileID: 11400000, guid: bace2133df016aa48854dc2cace37241, type: 2}
+    arabicFont: {fileID: 11400000, guid: 0b5ea742529a3fa49a25a938ba7570b1, type: 2}
+    sizeSp: 14
+    lineHeightSp: 18
+    characterSpacing: 0
+    arabicSizeSp: 15
+    arabicLineSpacing: 4
+    usage: Selected navigation label

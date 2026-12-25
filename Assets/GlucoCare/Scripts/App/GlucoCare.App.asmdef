@@ -1,0 +1,24 @@
+{
+    "name": "GlucoCare.App",
+    "rootNamespace": "GlucoCare.App",
+    "references": [
+        "GlucoCare.Core",
+        "GlucoCare.UI",
+        "GlucoCare.HealthData",
+        "GlucoCare.Cloud",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro",
+        "Unity.Notifications.Unified",
+        "Unity.Notifications.Android",
+        "Unity.Notifications.iOS"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
