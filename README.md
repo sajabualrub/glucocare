@@ -2,6 +2,8 @@
 
 A calm, bilingual (Arabic and English) diabetes companion that keeps glucose readings, medications, meals and activity in one place. This repository holds the Unity 6 / C# version.
 
+**Published app:** [Google Play](https://play.google.com/store/apps/details?id=com.robinhood.glucocare) | [App Store](https://apps.apple.com/jo/app/glucocare-diabetes-log/id6832495079)
+
 | Home | Glucose | Medications | Arabic, dark mode |
 |---|---|---|---|
 | ![Home](Docs/home_en.png) | ![Glucose](Docs/glucose_en.png) | ![Medications](Docs/meds_en.png) | ![Arabic](Docs/home_ar_dark.png) |
